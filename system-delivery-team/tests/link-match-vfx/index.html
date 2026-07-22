@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#05070f">
+  <title>星链矩阵 · 连连看</title>
+  <link rel="icon" type="image/svg+xml" href="assets/ui/sparkles.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell" aria-labelledby="game-title">
+    <header class="statusbar">
+      <div class="brand"><img class="brand-mark" src="assets/ui/sparkles.svg" alt=""><div><h1 id="game-title">星链矩阵</h1><p>连接同频星印</p></div></div>
+      <div class="readouts" aria-label="游戏状态">
+        <div class="readout timer" id="timer"><span>剩余时间</span><strong>03:00</strong><em id="timer-alert" hidden>告急</em></div>
+        <div class="readout"><span>星印</span><strong id="remaining">80</strong></div>
+        <div class="readout combo"><span>连击</span><strong id="combo">x1</strong></div>
+      </div>
+    </header>
+    <section class="play-area">
+      <div class="board-frame" id="board-frame">
+        <div class="board-glow"></div>
+        <div id="board" class="board" role="grid" aria-label="10 行 8 列星印棋盘" aria-rowcount="10" aria-colcount="8"></div>
+        <canvas id="path-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+        <canvas id="particle-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+        <div id="combo-burst" class="combo-burst" aria-hidden="true"></div>
+      </div>
+      <nav class="tools" aria-label="局内工具">
+        <button id="hint" class="tool"><img class="tool-icon" src="assets/ui/lightbulb.svg" alt=""><span>提示</span><b id="hint-count">3</b></button>
+        <button id="shuffle" class="tool"><img class="tool-icon" src="assets/ui/shuffle.svg" alt=""><span>洗牌</span><b id="shuffle-count">2</b></button>
+        <button id="pause" class="tool"><img class="tool-icon" id="pause-icon" src="assets/ui/pause.svg" alt=""><span id="pause-label">暂停</span></button>
+        <button id="restart" class="tool"><img class="tool-icon" src="assets/ui/rotate-ccw.svg" alt=""><span>重开</span></button>
+        <button id="audio-toggle" class="tool" type="button" aria-pressed="true" aria-label="关闭声音"><img class="tool-icon" id="audio-icon" src="assets/ui/volume-2.svg" alt=""><span id="audio-label">声音开</span></button>
+        <label class="volume-control" for="volume-slider"><img src="assets/ui/volume-2.svg" alt=""><span>音量</span><input id="volume-slider" type="range" min="0" max="100" step="5" value="100" aria-label="音效音量"><output id="volume-output" for="volume-slider">100%</output></label>
+        <button id="return-result" class="tool" hidden><img class="tool-icon" src="assets/ui/sparkles.svg" alt=""><span>返回结算</span></button>
+      </nav>
+    </section>
+  </main>
+  <div id="scrim" class="scrim" hidden>
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <img class="dialog-sigil" src="assets/ui/sparkles.svg" alt=""><h2 id="dialog-title"></h2><p id="dialog-copy"></p>
+      <div class="dialog-actions"><button id="dialog-primary" class="primary"></button><button id="dialog-secondary"></button></div>
+      <button id="dialog-audio-toggle" class="dialog-audio" type="button" aria-pressed="true" aria-label="关闭声音"><img id="dialog-audio-icon" src="assets/ui/volume-2.svg" alt=""><span id="dialog-audio-label">声音开</span></button>
+      <label class="dialog-volume" for="dialog-volume-slider"><span>音量</span><input id="dialog-volume-slider" type="range" min="0" max="100" step="5" value="100" aria-label="音效音量"><output id="dialog-volume-output" for="dialog-volume-slider">100%</output></label>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="announcer" class="sr-only" aria-live="assertive"></div>
+  <script src="app.js"></script>
+</body>
+</html>

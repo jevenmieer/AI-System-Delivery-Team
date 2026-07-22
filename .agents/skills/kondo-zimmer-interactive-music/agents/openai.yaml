@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kondo Zimmer Interactive Music"
+  short_description: "Evidence-backed methods for interactive music"
+  default_prompt: "Use $kondo-zimmer-interactive-music to handle this specialist task with evidence-backed master methods."

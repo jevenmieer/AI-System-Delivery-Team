@@ -1,0 +1,18 @@
+# Local migration and machine-specific state
+MIGRATION_MANIFEST.json
+
+# Dependency trees, caches and generated Python bytecode
+**/node_modules/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.cache/
+
+# Local environment and operating-system files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

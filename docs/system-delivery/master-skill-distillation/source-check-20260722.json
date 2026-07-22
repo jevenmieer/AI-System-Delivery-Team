@@ -1,0 +1,873 @@
+{
+  "checked_at": "2026-07-21T19:11:30.106292+00:00",
+  "total": 120,
+  "counts": {
+    "200": 99,
+    "429": 3,
+    "403": 12,
+    "None": 5,
+    "202": 1
+  },
+  "results": [
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S1",
+      "url": "https://www.newyorker.com/magazine/2010/12/20/master-of-play",
+      "status": 200,
+      "final_url": "https://www.newyorker.com/magazine/2010/12/20/master-of-play"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=VwZi58u1FjI",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=VwZi58u1FjI"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S3",
+      "url": "https://spritecell.com/bp10-shigeru-miyamoto/",
+      "status": 200,
+      "final_url": "https://spritecell.com/bp10-shigeru-miyamoto/"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S4",
+      "url": "https://www.digitpress.com/library/books/book_art_of_computer_game_design.pdf",
+      "status": 200,
+      "final_url": "https://www.digitpress.com/library/books/book_art_of_computer_game_design.pdf"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S5",
+      "url": "https://books.google.com/books/about/Chris_Crawford_on_Game_Design.html?id=USBbi1Dyw4sC",
+      "status": 200,
+      "final_url": "https://books.google.com/books/about/Chris_Crawford_on_Game_Design.html?id=USBbi1Dyw4sC"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S6",
+      "url": "https://www.erasmatazz.com/personal/videos/creativity-and-game-design.html",
+      "status": 200,
+      "final_url": "https://www.erasmatazz.com/personal/videos/creativity-and-game-design.html"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S7",
+      "url": "https://erasmatazz.com/personal/videos/the-mystique-of-the-loop.html",
+      "status": 200,
+      "final_url": "https://erasmatazz.com/personal/videos/the-mystique-of-the-loop.html"
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "id": "S8",
+      "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S1",
+      "url": "https://openlibrary.org/search?q=The+Animator%27s+Survival+Kit+Richard+Williams",
+      "status": 429,
+      "final_url": "https://openlibrary.org/search?q=The+Animator%27s+Survival+Kit+Richard+Williams",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S2",
+      "url": "https://www.awn.com/animationworld/interview-richard-williams",
+      "status": 403,
+      "final_url": "https://www.awn.com/animationworld/interview-richard-williams",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S3",
+      "url": "https://en.wikipedia.org/wiki/The_Thief_and_the_Cobbler",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/The_Thief_and_the_Cobbler"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S4",
+      "url": "https://www.skwigly.co.uk/glen-keane-part-2/",
+      "status": 200,
+      "final_url": "https://www.skwigly.co.uk/glen-keane-part-2/"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S5",
+      "url": "https://blog.syncsketch.com/creator-stories/glen-keane-interview-over-the-moon/",
+      "status": 200,
+      "final_url": "https://blog.syncsketch.com/creator-stories/glen-keane-interview-over-the-moon/"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S6",
+      "url": "https://www.youtube.com/watch?v=GSbkn6mCfXE",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=GSbkn6mCfXE"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S7",
+      "url": "https://en.wikipedia.org/wiki/Glen_Keane",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Glen_Keane"
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "id": "S8",
+      "url": "https://www.awn.com/",
+      "status": 403,
+      "final_url": "https://www.awn.com/",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S1",
+      "url": "https://www.ilm.com/young-sherlock-holmes-ilm-dennis-muren-interview/",
+      "status": 200,
+      "final_url": "https://www.ilm.com/young-sherlock-holmes-ilm-dennis-muren-interview/"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S2",
+      "url": "https://3dvf.com/actualite-18633-interview-3dvf-rencontre-avec-legendaire-dennis-muren-40ans-vfx-chez-ilm-html/",
+      "status": 200,
+      "final_url": "https://3dvf.com/actualite-18633-interview-3dvf-rencontre-avec-legendaire-dennis-muren-40ans-vfx-chez-ilm-html/"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S3",
+      "url": "https://en.wikipedia.org/wiki/Dennis_Muren",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Dennis_Muren"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S4",
+      "url": "https://www.ilm.com/john-knoll-interview-star-wars-mandalorian-grogu-ilm-vfx/",
+      "status": 200,
+      "final_url": "https://www.ilm.com/john-knoll-interview-star-wars-mandalorian-grogu-ilm-vfx/"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S5",
+      "url": "https://www.ilm.com/vfx/star-wars-episode-ii-attack-of-the-clones/",
+      "status": 200,
+      "final_url": "https://www.ilm.com/vfx/star-wars-episode-ii-attack-of-the-clones/"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S6",
+      "url": "https://openlibrary.org/search?q=Creating+the+Worlds+of+Star+Wars+John+Knoll",
+      "status": null,
+      "final_url": "https://openlibrary.org/search?q=Creating+the+Worlds+of+Star+Wars+John+Knoll",
+      "error": "TimeoutError"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S7",
+      "url": "https://en.wikipedia.org/wiki/John_Knoll",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/John_Knoll"
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "id": "S8",
+      "url": "https://www.ilm.com/",
+      "status": 200,
+      "final_url": "https://www.ilm.com/"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S1",
+      "url": "https://seblagarde.wordpress.com/2017/09/09/siggraph-2017-physically-based-materials-where-are-we/",
+      "status": 200,
+      "final_url": "https://seblagarde.wordpress.com/2017/09/09/siggraph-2017-physically-based-materials-where-are-we/"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S2",
+      "url": "https://seblagarde.wordpress.com/2018/09/03/siggraph-2018-the-road-toward-unified-rendering-with-unitys-high-definition-render-pipeline/",
+      "status": 200,
+      "final_url": "https://seblagarde.wordpress.com/2018/09/03/siggraph-2018-the-road-toward-unified-rendering-with-unitys-high-definition-render-pipeline/"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S3",
+      "url": "https://seblagarde.wordpress.com/2016/08/28/siggraph-2016-an-artist-friendly-workflow-for-panoramic-hdri/",
+      "status": 200,
+      "final_url": "https://seblagarde.wordpress.com/2016/08/28/siggraph-2016-an-artist-friendly-workflow-for-panoramic-hdri/"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S4",
+      "url": "https://blog.selfshadow.com/publications/s2014-shading-course/",
+      "status": 200,
+      "final_url": "https://blog.selfshadow.com/publications/s2014-shading-course/"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S5",
+      "url": "https://www.unrealengine.com/en-US/virtual-production",
+      "status": 403,
+      "final_url": "https://www.unrealengine.com/en-US/virtual-production",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S6",
+      "url": "https://www.unrealengine.com/en-US/developer-interviews",
+      "status": 403,
+      "final_url": "https://www.unrealengine.com/en-US/developer-interviews",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S7",
+      "url": "https://www.epicgames.com/site/en-US/about",
+      "status": 403,
+      "final_url": "https://www.epicgames.com/site/en-US/about",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "id": "S8",
+      "url": "https://www.siggraph.org/",
+      "status": 200,
+      "final_url": "https://www.siggraph.org/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S1",
+      "url": "https://www.rogerdeakins.com/",
+      "status": 200,
+      "final_url": "https://www.rogerdeakins.com/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S2",
+      "url": "https://teamdeakins.libsyn.com/",
+      "status": 200,
+      "final_url": "https://teamdeakins.libsyn.com/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S3",
+      "url": "https://www.theguardian.com/film/2026/feb/08/roger-deakins-cinematographer-interview-coen-brothers-mendes-scorsese-memoir-reflections-on-cinematography",
+      "status": 200,
+      "final_url": "https://www.theguardian.com/film/2026/feb/08/roger-deakins-cinematographer-interview-coen-brothers-mendes-scorsese-memoir-reflections-on-cinematography"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S4",
+      "url": "https://theasc.com/article/flashback-apocalypse-now/",
+      "status": 200,
+      "final_url": "https://theasc.com/article/flashback-apocalypse-now/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S5",
+      "url": "https://www.aiccine.com/interview/writing-with-light-vittorio-storaro-aic-asc-on-bertolucci-vision-and-legacy/",
+      "status": 200,
+      "final_url": "https://www.aiccine.com/interview/writing-with-light-vittorio-storaro-aic-asc-on-bertolucci-vision-and-legacy/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S6",
+      "url": "https://dcsonline.org/news/cooke-optics-insights-series-vittorio-storaro-asc-aic-shares-his-thoughts-on-colour/",
+      "status": 200,
+      "final_url": "https://dcsonline.org/news/cooke-optics-insights-series-vittorio-storaro-asc-aic-shares-his-thoughts-on-colour/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S7",
+      "url": "https://theasc.com/",
+      "status": 200,
+      "final_url": "https://theasc.com/"
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "id": "S8",
+      "url": "https://en.wikipedia.org/wiki/Roger_Deakins",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Roger_Deakins"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S1",
+      "url": "https://archive.org/details/GDC2007Kondo",
+      "status": 200,
+      "final_url": "https://archive.org/details/GDC2007Kondo"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=67Vht-er448",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=67Vht-er448"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S3",
+      "url": "https://en.wikipedia.org/wiki/Koji_Kondo",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Koji_Kondo"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S4",
+      "url": "https://musictech.com/features/hans-zimmer-interview/",
+      "status": 200,
+      "final_url": "https://musictech.com/features/hans-zimmer-interview/"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S5",
+      "url": "https://www.youtube.com/watch?v=TbeevzNmU1g",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=TbeevzNmU1g"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S6",
+      "url": "https://www.masterclass.com/classes/hans-zimmer-teaches-film-scoring",
+      "status": 403,
+      "final_url": "https://www.masterclass.com/classes/hans-zimmer-teaches-film-scoring",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S7",
+      "url": "https://www.reddit.com/r/IAmA/comments/1g4wkt/i_am_hans_zimmer_ask_me_anything/",
+      "status": 200,
+      "final_url": "https://www.reddit.com/r/IAmA/comments/1g4wkt/i_am_hans_zimmer_ask_me_anything/"
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "id": "S8",
+      "url": "https://en.wikipedia.org/wiki/Hans_Zimmer",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Hans_Zimmer"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S1",
+      "url": "https://www.starwars.com/news/empire-at-40-ben-burtt-interview",
+      "status": 200,
+      "final_url": "https://www.starwars.com/news/empire-at-40-ben-burtt-interview"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S2",
+      "url": "https://www.skysound.com/people/ben-burtt/",
+      "status": 200,
+      "final_url": "https://www.skysound.com/people/ben-burtt/"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S3",
+      "url": "https://benburttinterviews.blogspot.com/",
+      "status": 200,
+      "final_url": "https://benburttinterviews.blogspot.com/"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S4",
+      "url": "https://www.imdb.com/name/nm0314698/",
+      "status": 202,
+      "final_url": "https://www.imdb.com/name/nm0314698/"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S5",
+      "url": "https://www.youtube.com/results?search_query=Scott+Gershin+sound+design",
+      "status": 200,
+      "final_url": "https://www.youtube.com/results?search_query=Scott+Gershin+sound+design"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S6",
+      "url": "https://www.gamesoundcon.com/",
+      "status": 200,
+      "final_url": "https://www.gamesoundcon.com/"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S7",
+      "url": "https://en.wikipedia.org/wiki/Ben_Burtt",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Ben_Burtt"
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "id": "S8",
+      "url": "https://www.asoundeffect.com/",
+      "status": 200,
+      "final_url": "https://www.asoundeffect.com/"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S1",
+      "url": "https://www.brianschmidtstudios.com/interviews",
+      "status": 200,
+      "final_url": "https://www.brianschmidtstudios.com/interviews"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S2",
+      "url": "https://www.gamesoundcon.com/",
+      "status": 200,
+      "final_url": "https://www.gamesoundcon.com/"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S3",
+      "url": "https://www.brianschmidtstudios.com/",
+      "status": 200,
+      "final_url": "https://www.brianschmidtstudios.com/"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S4",
+      "url": "https://mitpress.mit.edu/9780262537773/game-sound/",
+      "status": 403,
+      "final_url": "https://mitpress.mit.edu/9780262537773/game-sound/",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S5",
+      "url": "https://vgmonline.net/karencollinsinterview/",
+      "status": 200,
+      "final_url": "https://vgmonline.net/karencollinsinterview/"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S6",
+      "url": "https://www.asoundeffect.com/beep-game-audio-documentary/",
+      "status": 200,
+      "final_url": "https://www.asoundeffect.com/beep-game-audio-documentary/"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S7",
+      "url": "https://mitpress.mit.edu/9780262018678/playing-with-sound/",
+      "status": 403,
+      "final_url": "https://mitpress.mit.edu/9780262018678/playing-with-sound/",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "id": "S8",
+      "url": "https://www.audiogang.org/",
+      "status": 200,
+      "final_url": "https://www.audiogang.org/"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S1",
+      "url": "https://openlibrary.org/search?q=Computers+as+Theatre+Brenda+Laurel",
+      "status": 429,
+      "final_url": "https://openlibrary.org/search?q=Computers+as+Theatre+Brenda+Laurel",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S2",
+      "url": "https://www.si.edu/media/NMAH/NMAH-AC1498_Transcript_BrendaLaurel.pdf",
+      "status": 200,
+      "final_url": "https://www.si.edu/media/NMAH/NMAH-AC1498_Transcript_BrendaLaurel.pdf"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S3",
+      "url": "https://en.wikipedia.org/wiki/Brenda_Laurel",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Brenda_Laurel"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S4",
+      "url": "https://openlibrary.org/search?q=Chris+Crawford+on+Interactive+Storytelling",
+      "status": 429,
+      "final_url": "https://openlibrary.org/search?q=Chris+Crawford+on+Interactive+Storytelling",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S5",
+      "url": "https://www.erasmatazz.com/personal/videos/creativity-and-game-design.html",
+      "status": 200,
+      "final_url": "https://www.erasmatazz.com/personal/videos/creativity-and-game-design.html"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S6",
+      "url": "https://erasmatazz.com/personal/videos/the-mystique-of-the-loop.html",
+      "status": 200,
+      "final_url": "https://erasmatazz.com/personal/videos/the-mystique-of-the-loop.html"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S7",
+      "url": "https://en.wikipedia.org/wiki/Chris_Crawford_(game_designer)",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Chris_Crawford_(game_designer)"
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "id": "S8",
+      "url": "https://icids.org/",
+      "status": 200,
+      "final_url": "https://icids.org/"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S1",
+      "url": "https://openlibrary.org/search?q=Secrets+and+Lies+Bruce+Schneier",
+      "status": null,
+      "final_url": "https://openlibrary.org/search?q=Secrets+and+Lies+Bruce+Schneier",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S2",
+      "url": "https://www.schneier.com/",
+      "status": 200,
+      "final_url": "https://www.schneier.com/"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S3",
+      "url": "https://www.schneier.com/tag/security-engineering/",
+      "status": 200,
+      "final_url": "https://www.schneier.com/tag/security-engineering/"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S4",
+      "url": "https://www.cl.cam.ac.uk/~rja14/book.html",
+      "status": 200,
+      "final_url": "https://www.cl.cam.ac.uk/archive/rja14/book.html"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S5",
+      "url": "https://www.cl.cam.ac.uk/~rja14/",
+      "status": 200,
+      "final_url": "https://www.cl.cam.ac.uk/archive/rja14/"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S6",
+      "url": "https://www.youtube.com/watch?v=zoIBSnqKSCw",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=zoIBSnqKSCw"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S7",
+      "url": "https://en.wikipedia.org/wiki/Ross_J._Anderson",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Ross_J._Anderson"
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "id": "S8",
+      "url": "https://www.cl.cam.ac.uk/research/security/",
+      "status": 200,
+      "final_url": "https://www.cl.cam.ac.uk/research/security/"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S1",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "status": 200,
+      "final_url": "https://sre.google/sre-book/table-of-contents/"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S2",
+      "url": "https://sre.google/workbook/table-of-contents/",
+      "status": 200,
+      "final_url": "https://sre.google/workbook/table-of-contents/"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S3",
+      "url": "https://sre.google/sre-book/preface/",
+      "status": 200,
+      "final_url": "https://sre.google/sre-book/preface/"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S4",
+      "url": "https://www.oreilly.com/library/view/observability-engineering/9781492076438/",
+      "status": 403,
+      "final_url": "https://www.oreilly.com/library/view/observability-engineering/9781492076438/",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S5",
+      "url": "https://charity.wtf/",
+      "status": 200,
+      "final_url": "https://charity.wtf/"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S6",
+      "url": "https://www.techtarget.com/searchitoperations/podcast/Charity-Majors-on-AI-observability-and-the-future-of-SRE",
+      "status": 200,
+      "final_url": "https://www.techtarget.com/searchitoperations/podcast/Charity-Majors-on-AI-observability-and-the-future-of-SRE"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S7",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "status": 200,
+      "final_url": "https://sre.google/sre-book/monitoring-distributed-systems/"
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "id": "S8",
+      "url": "https://sre.google/",
+      "status": 200,
+      "final_url": "https://sre.google/"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S1",
+      "url": "https://trace.umd.edu/",
+      "status": 200,
+      "final_url": "https://trace.umd.edu/"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S2",
+      "url": "https://ischool.umd.edu/wp-content/uploads/Vanderheiden-Vitae-Oct-2022.pdf",
+      "status": 200,
+      "final_url": "https://info.umd.edu:443/wp-content/uploads/Vanderheiden-Vitae-Oct-2022.pdf"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S3",
+      "url": "https://dl.acm.org/profile/81100641036",
+      "status": 403,
+      "final_url": "https://dl.acm.org/profile/81100641036",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S4",
+      "url": "https://mitpress.mit.edu/9780262539487/mismatch/",
+      "status": 403,
+      "final_url": "https://mitpress.mit.edu/9780262539487/mismatch/",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S5",
+      "url": "https://inclusive.microsoft.design/",
+      "status": 200,
+      "final_url": "https://inclusive.microsoft.design/"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S6",
+      "url": "https://codesigncollaborative.org/we-design-online-exhibition/kat-holmes/",
+      "status": 200,
+      "final_url": "https://codesigncollaborative.org/we-design-online-exhibition/kat-holmes/"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S7",
+      "url": "https://www.w3.org/WAI/",
+      "status": 200,
+      "final_url": "https://www.w3.org/WAI/"
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "id": "S8",
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "status": 200,
+      "final_url": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S1",
+      "url": "https://experimentguide.com/",
+      "status": 200,
+      "final_url": "https://experimentguide.com/"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S2",
+      "url": "https://ronkohavi.com/",
+      "status": 200,
+      "final_url": "https://ronkohavi.com/"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S3",
+      "url": "https://www.youtube.com/watch?v=kTAFOCynWIg",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=kTAFOCynWIg"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S4",
+      "url": "https://dataintensive.net/",
+      "status": 200,
+      "final_url": "https://dataintensive.net/"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S5",
+      "url": "https://martin.kleppmann.com/",
+      "status": 200,
+      "final_url": "https://martin.kleppmann.com/"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S6",
+      "url": "https://www.cst.cam.ac.uk/people/mk428",
+      "status": 200,
+      "final_url": "https://www.cst.cam.ac.uk/people/mk428"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S7",
+      "url": "https://www.youtube.com/watch?v=ZfhQ-fIg4EU",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=ZfhQ-fIg4EU"
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "id": "S8",
+      "url": "https://www.confluent.io/blog/author/martin-kleppmann/",
+      "status": 200,
+      "final_url": "https://www.confluent.io/blog/author/martin-kleppmann/"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S1",
+      "url": "https://www.katedwards.com/",
+      "status": 200,
+      "final_url": "https://www.katedwards.com/"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S2",
+      "url": "https://www.youtube.com/watch?v=StKQKp_Q1Sk",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=StKQKp_Q1Sk"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S3",
+      "url": "https://en.wikipedia.org/wiki/Kate_Edwards",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Kate_Edwards"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S4",
+      "url": "https://openlibrary.org/search?q=The+Game+Localization+Handbook+Heather+Chandler",
+      "status": null,
+      "final_url": "https://openlibrary.org/search?q=The+Game+Localization+Handbook+Heather+Chandler",
+      "error": "URLError"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S5",
+      "url": "https://www.youtube.com/results?search_query=Heather+Chandler+game+localization",
+      "status": 200,
+      "final_url": "https://www.youtube.com/results?search_query=Heather+Chandler+game+localization"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S6",
+      "url": "https://igda.org/sigs/localization/",
+      "status": 200,
+      "final_url": "https://igda.org/sigs/localization/"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S7",
+      "url": "https://www.researchgate.net/publication/274668581_The_game_localization_handbook_by_Heather_Maxwell_Chandler_and_Stephanie_O_Deming",
+      "status": 403,
+      "final_url": "https://www.researchgate.net/publication/274668581_The_game_localization_handbook_by_Heather_Maxwell_Chandler_and_Stephanie_O_Deming",
+      "error": "HTTPError"
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "id": "S8",
+      "url": "https://www.w3.org/International/",
+      "status": 200,
+      "final_url": "https://www.w3.org/International/"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S1",
+      "url": "https://openlibrary.org/search?q=Creativity+Inc+Ed+Catmull",
+      "status": null,
+      "final_url": "https://openlibrary.org/search?q=Creativity+Inc+Ed+Catmull",
+      "error": "URLError"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S2",
+      "url": "https://hbr.org/2008/09/how-pixar-fosters-collective-creativity",
+      "status": 200,
+      "final_url": "https://hbr.org/2008/09/how-pixar-fosters-collective-creativity"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S3",
+      "url": "https://www.youtube.com/watch?v=kc1mAkBzio8",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=kc1mAkBzio8"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S4",
+      "url": "https://openlibrary.org/search?q=The+Goal+Eliyahu+Goldratt",
+      "status": null,
+      "final_url": "https://openlibrary.org/search?q=The+Goal+Eliyahu+Goldratt",
+      "error": "URLError"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S5",
+      "url": "https://www.toc-goldratt.com/",
+      "status": 200,
+      "final_url": "https://www.toc-goldratt.com/en"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S6",
+      "url": "https://www.youtube.com/watch?v=6ffhW9WAUv0",
+      "status": 200,
+      "final_url": "https://www.youtube.com/watch?v=6ffhW9WAUv0"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S7",
+      "url": "https://en.wikipedia.org/wiki/Edwin_Catmull",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Edwin_Catmull"
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "id": "S8",
+      "url": "https://en.wikipedia.org/wiki/Eliyahu_M._Goldratt",
+      "status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Eliyahu_M._Goldratt"
+    }
+  ]
+}

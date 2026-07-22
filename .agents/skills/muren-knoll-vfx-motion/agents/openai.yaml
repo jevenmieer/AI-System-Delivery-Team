@@ -1,0 +1,4 @@
+interface:
+  display_name: "Muren Knoll VFX Motion"
+  short_description: "Evidence-backed methods for VFX and motion"
+  default_prompt: "Use $muren-knoll-vfx-motion to handle this specialist task with evidence-backed master methods."

@@ -1,0 +1,62 @@
+{
+  "suite": "implementation-full-scale-performance-v0.2",
+  "fixture": {
+    "goals": 1000,
+    "operations": 20000,
+    "events": 20000
+  },
+  "method": "real CLI subprocess samples on a 1000-goal/20000-operation/20000-event SQLite v1 fixture",
+  "metrics": {
+    "startup_and_list_ms": {
+      "count": 20,
+      "min_ms": 112.162,
+      "mean_ms": 187.003,
+      "p95_ms": 248.427,
+      "max_ms": 291.452
+    },
+    "query_show_ms": {
+      "count": 20,
+      "min_ms": 108.291,
+      "mean_ms": 178.851,
+      "p95_ms": 263.269,
+      "max_ms": 287.743
+    },
+    "create_ms": {
+      "count": 20,
+      "min_ms": 95.02,
+      "mean_ms": 180.299,
+      "p95_ms": 258.539,
+      "max_ms": 298.089
+    },
+    "advance_ms": {
+      "count": 20,
+      "min_ms": 92.257,
+      "mean_ms": 172.438,
+      "p95_ms": 234.269,
+      "max_ms": 266.326
+    },
+    "reject_ms": {
+      "count": 20,
+      "min_ms": 118.075,
+      "mean_ms": 168.236,
+      "p95_ms": 200.451,
+      "max_ms": 201.075
+    },
+    "recovery_ms": {
+      "count": 10,
+      "min_ms": 142.077,
+      "mean_ms": 181.242,
+      "p95_ms": 229.188,
+      "max_ms": 229.188
+    }
+  },
+  "budgets": {
+    "QB-001_create": true,
+    "QB-001_advance": true,
+    "QB-001_reject": true,
+    "QB-001_query": true,
+    "QB-002_startup": true,
+    "QB-003_recovery": true
+  },
+  "all_budgets_met": true
+}

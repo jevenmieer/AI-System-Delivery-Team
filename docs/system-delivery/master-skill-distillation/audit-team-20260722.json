@@ -1,0 +1,311 @@
+{
+  "audit": "master-skill-distillation",
+  "skills": {
+    "miyamoto-crawford-interactive-experience": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "keane-williams-animation-art": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "muren-knoll-vfx-motion": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "libreri-lagarde-technical-art": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "deakins-storaro-cinematography-lighting": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "kondo-zimmer-interactive-music": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "burtt-gershin-sound-design": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "schmidt-collins-technical-audio": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "laurel-crawford-narrative-content": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "schneier-anderson-security-privacy": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "beyer-majors-reliability-operations": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "vanderheiden-holmes-accessibility-inclusion": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "kohavi-kleppmann-data-experimentation": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "edwards-chandler-localization-culturalization": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    },
+    "catmull-goldratt-delivery-orchestration": {
+      "exists": true,
+      "utf8": true,
+      "todo_count": 0,
+      "research_files": [
+        "01-sources.md",
+        "02-extraction-notes.md",
+        "03-key-quotes.md"
+      ],
+      "source_count": 8,
+      "unique_source_urls": 8,
+      "quote_count": 20,
+      "untraced_quote_count": 0,
+      "valid": true
+    }
+  },
+  "agents": {
+    "interactive-experience-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "animation-art-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "vfx-motion-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "technical-art-pipeline-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "cinematography-lighting-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "interactive-music-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "sound-design-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "technical-audio-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "narrative-content-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "security-privacy-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "reliability-operations-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "accessibility-inclusion-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "data-experimentation-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "localization-culturalization-lead": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    },
+    "system-delivery-orchestrator": {
+      "exists": true,
+      "toml": true,
+      "skill_bound": true
+    }
+  },
+  "skill_pass": 15,
+  "skill_total": 15,
+  "agent_pass": 15,
+  "agent_total": 15
+}

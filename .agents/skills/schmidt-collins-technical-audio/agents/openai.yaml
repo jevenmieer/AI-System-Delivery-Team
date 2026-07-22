@@ -1,0 +1,4 @@
+interface:
+  display_name: "Schmidt Collins Technical Audio"
+  short_description: "Evidence-backed methods for technical audio"
+  default_prompt: "Use $schmidt-collins-technical-audio to handle this specialist task with evidence-backed master methods."

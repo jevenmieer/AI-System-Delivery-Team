@@ -1,0 +1,21 @@
+test_all_allowed_edges_are_executable (test_local_goal.GoalTrackerTests.test_all_allowed_edges_are_executable) ... ok
+test_cli_contract_and_unicode (test_local_goal.GoalTrackerTests.test_cli_contract_and_unicode) ... ok
+test_corrupt_audit_details_is_explicit_storage_error (test_local_goal.GoalTrackerTests.test_corrupt_audit_details_is_explicit_storage_error) ... ok
+test_corruption_and_unknown_schema_are_explicit (test_local_goal.GoalTrackerTests.test_corruption_and_unknown_schema_are_explicit) ... ok
+test_crash_after_commit_replays_without_duplicate (test_local_goal.GoalTrackerTests.test_crash_after_commit_replays_without_duplicate) ... ok
+test_crash_before_commit_rolls_back (test_local_goal.GoalTrackerTests.test_crash_before_commit_rolls_back) ... ok
+test_create_replay_conflict_and_queries (test_local_goal.GoalTrackerTests.test_create_replay_conflict_and_queries) ... ok
+test_inconsistent_operation_result_requires_recovery (test_local_goal.GoalTrackerTests.test_inconsistent_operation_result_requires_recovery) ... ok
+test_lock_returns_bounded_busy_error (test_local_goal.GoalTrackerTests.test_lock_returns_bounded_busy_error) ... ok
+test_malformed_schema_version_is_controlled_json (test_local_goal.GoalTrackerTests.test_malformed_schema_version_is_controlled_json) ... ok
+test_missing_goal_and_usage_bounds (test_local_goal.GoalTrackerTests.test_missing_goal_and_usage_bounds) ... ok
+test_missing_goal_cli_replays_not_found (test_local_goal.GoalTrackerTests.test_missing_goal_cli_replays_not_found) ... ok
+test_operation_replay_and_conflict (test_local_goal.GoalTrackerTests.test_operation_replay_and_conflict) ... ok
+test_rejected_operation_replays_original_error (test_local_goal.GoalTrackerTests.test_rejected_operation_replays_original_error) ... ok
+test_transition_matrix_and_rejection_preserve_state (test_local_goal.GoalTrackerTests.test_transition_matrix_and_rejection_preserve_state) ... ok
+test_truncated_data_page_is_explicit_and_preserved (test_local_goal.GoalTrackerTests.test_truncated_data_page_is_explicit_and_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 4.194s
+
+OK

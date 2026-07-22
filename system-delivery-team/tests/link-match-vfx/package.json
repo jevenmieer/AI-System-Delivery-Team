@@ -1,0 +1,21 @@
+{
+  "name": "link-match-vfx-test",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node scripts/copy-icons.mjs",
+    "build": "node scripts/build.mjs",
+    "performance": "node scripts/performance-check.mjs",
+    "test": "node --test",
+    "check": "npm run test && npm run build"
+  },
+  "dependencies": {
+    "graphology": "0.26.0",
+    "graphology-shortest-path": "2.1.0",
+    "lucide-static": "1.25.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

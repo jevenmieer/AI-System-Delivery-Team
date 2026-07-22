@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laurel Crawford Narrative Content"
+  short_description: "Evidence-backed methods for narrative content"
+  default_prompt: "Use $laurel-crawford-narrative-content to handle this specialist task with evidence-backed master methods."

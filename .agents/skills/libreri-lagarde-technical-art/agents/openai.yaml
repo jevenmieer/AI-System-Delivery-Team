@@ -1,0 +1,4 @@
+interface:
+  display_name: "Libreri Lagarde Technical Art"
+  short_description: "Evidence-backed methods for technical art"
+  default_prompt: "Use $libreri-lagarde-technical-art to handle this specialist task with evidence-backed master methods."

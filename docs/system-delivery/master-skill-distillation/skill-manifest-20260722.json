@@ -1,0 +1,457 @@
+{
+  "manifest": "MASTER-SKILL-20260722",
+  "skill_count": 15,
+  "file_count": 75,
+  "files": [
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "path": "SKILL.md",
+      "sha256": "3fcd682cfda43370d85490a417b806352db9df7d05827ec562575da5ac2382d9",
+      "bytes": 6459
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "path": "references/research/01-sources.md",
+      "sha256": "732d79cfa746d27117b71fac1419ff03d440f7acf0150bd834e52aa561d83346",
+      "bytes": 3320
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "849f364d3af115f41f505e857b5d5263ef781ff02ffcab31cd862e64239cb49a",
+      "bytes": 4978
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "33683338bcaf290acc7bcef12cc47868a9a283e4c9010db72b60148c3031494d",
+      "bytes": 3809
+    },
+    {
+      "skill": "miyamoto-crawford-interactive-experience",
+      "path": "agents/openai.yaml",
+      "sha256": "ec47504dc4e7d021022f3724d725ab1f3a310c8d02d80149ac1596af0403e9bd",
+      "bytes": 282
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "path": "SKILL.md",
+      "sha256": "92982f6a25506128bf6c2e7b1ebded43825cf337bd94d005bceaf88efb92352a",
+      "bytes": 6112
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "path": "references/research/01-sources.md",
+      "sha256": "37560c03e3eb1f30ad0335877b6e180abe3884a3043b31412bf5882bdf4caf4e",
+      "bytes": 3150
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "ecc45de8d9a4a7a0094f4514ec874064591974f9e553513485342d0ca65b927e",
+      "bytes": 4827
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "88a0c51db844ef4f2f6102d88d98117bb5d7c6259b1dfd3415e592068a236413",
+      "bytes": 3666
+    },
+    {
+      "skill": "keane-williams-animation-art",
+      "path": "agents/openai.yaml",
+      "sha256": "835d9a84baf19408b718abe3d7c15d4816fc95778fa405c9dbc4a2a50fb53e5b",
+      "bytes": 253
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "path": "SKILL.md",
+      "sha256": "9cc25ed037e1caee37ad8e169c7b322873d015ad72c5607010a9f73f5cd50d4c",
+      "bytes": 5968
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "path": "references/research/01-sources.md",
+      "sha256": "15e03a25e273db15e6c63c1146109c64a47fb75c30c3087d8dbd534672d138d8",
+      "bytes": 3187
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "960416859eb7ebc2648fec81f591971c6b387563bdb4adc06291df01f5cfe758",
+      "bytes": 4591
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "78e7bb5df4a7e88255bd8bbf65c6dad58848b217bd05e18c7d944f32e38d86fb",
+      "bytes": 3377
+    },
+    {
+      "skill": "muren-knoll-vfx-motion",
+      "path": "agents/openai.yaml",
+      "sha256": "3cb527a88ce0dd945e9f2744f6a515ba1481202c7ead0b153bec9eb0b84bfe33",
+      "bytes": 238
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "path": "SKILL.md",
+      "sha256": "f168620db8e7fc67457c59928e7ca6074a9756fdf126f40c2bc7c931fd972034",
+      "bytes": 6095
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "path": "references/research/01-sources.md",
+      "sha256": "9338926266cea7113d91c6243e1d4dbb917965655b135ffe4c00f47c4874f291",
+      "bytes": 3452
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "ec1319ea078376a5611d2073d6bda6ee07f6494aa262010105bc1df7a90f1955",
+      "bytes": 4540
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "f15c5743fcb98bd4e3704310632ea10f3bd609855c0509bd5f8e03b69e8bb60d",
+      "bytes": 3323
+    },
+    {
+      "skill": "libreri-lagarde-technical-art",
+      "path": "agents/openai.yaml",
+      "sha256": "12940aa4226da0c0445d717f0680bb07449007df9e9dc7ef317a869e4ab45e78",
+      "bytes": 251
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "path": "SKILL.md",
+      "sha256": "0200f0ff57de3d6154295a9d365a5f4533c7550cc58b3299da35fd41273b3665",
+      "bytes": 5887
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "path": "references/research/01-sources.md",
+      "sha256": "2c44977882f0e528e6ade0d255ad0ad926f8f46a90f784af6fec5d82ed0f4150",
+      "bytes": 3270
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "949a942242a69ce5215d56780b925b36a00180cecad7b76e7631795917d9805e",
+      "bytes": 4464
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "a72cc90e84eb8b420defd897a31a809edbd3255455211ab2487af7d969228555",
+      "bytes": 3299
+    },
+    {
+      "skill": "deakins-storaro-cinematography-lighting",
+      "path": "agents/openai.yaml",
+      "sha256": "5e9944f5e33c7bf75ad0bb8e7d2d2d3f84c842f2749c84bc3404cdee46cfdebd",
+      "bytes": 268
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "path": "SKILL.md",
+      "sha256": "d9d3eee9663eb33710cc33b94af6078f722bbf76ac6afa99745ff112a4c37eeb",
+      "bytes": 5777
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "path": "references/research/01-sources.md",
+      "sha256": "9cd5acfb1b283eb239702a149e50494f55604298baca1157b74cca292b9fa5fb",
+      "bytes": 3071
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "4b6e30c0da3d727936024dd314062bffd4b881d17c1f9f82fb333c47d47f97c3",
+      "bytes": 4526
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "935223c5f1ee27e7df7a27a5d5e753affe28520068ba6d4b6fcdf96917e735d6",
+      "bytes": 3349
+    },
+    {
+      "skill": "kondo-zimmer-interactive-music",
+      "path": "agents/openai.yaml",
+      "sha256": "241bcf77b42e2970d9f86541886ecdc210445ab2cdaf11fdeaea7b570020fc0a",
+      "bytes": 257
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "path": "SKILL.md",
+      "sha256": "37eb1bd6bf0deb1a29994f509927f0bb7afc281b90cd980ebe6b99a092ab3aaa",
+      "bytes": 5674
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "path": "references/research/01-sources.md",
+      "sha256": "e3388e7bba759627213f3e74771fcec035e2ca58550ffe8af9307bf821a092bf",
+      "bytes": 3069
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "986432fba209adc7a31d03e344913780589abff6c1c2d8c79c9cc10b9c45b44c",
+      "bytes": 4494
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "3199edbf7643d534589f1e786af92463054600bcebde3374106ab0c3f78af039",
+      "bytes": 3309
+    },
+    {
+      "skill": "burtt-gershin-sound-design",
+      "path": "agents/openai.yaml",
+      "sha256": "984ee9fb5456c74c05f3d2396ba2d59864215c97c55b02c4c2e176e5fb67bfe9",
+      "bytes": 244
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "path": "SKILL.md",
+      "sha256": "422e998231d366b07b3313f794416f1ad2661e66ad24f008cc097793eba291da",
+      "bytes": 5685
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "path": "references/research/01-sources.md",
+      "sha256": "f343e317512d1e3706b5a0fcbe2a44686ab09ff91ec8b6f6b5bcd685907c5661",
+      "bytes": 3145
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "f3a2899f1471378148e04aaa1c051e0262d0baf213038b5c40a20722457b813a",
+      "bytes": 4501
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "a09953c9a3c879f07bb2f20488d5d571be60eec9cf1e30197cb134f6303b9cb0",
+      "bytes": 3445
+    },
+    {
+      "skill": "schmidt-collins-technical-audio",
+      "path": "agents/openai.yaml",
+      "sha256": "ce690c0f7db5290e4e916f8785b7c08e41aab76080ca2254254e64982a5d3b02",
+      "bytes": 257
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "path": "SKILL.md",
+      "sha256": "962df26f80300823e01678c6a5445fc8422ce4e706d19a81162287500fa927f7",
+      "bytes": 5765
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "path": "references/research/01-sources.md",
+      "sha256": "c9f9e53e260be8435170b3b8ae8e7dd2cbf3f51a6c3ba32d0f277bc93e034c95",
+      "bytes": 3143
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "858c9aa77a8a4ee2b66f57ce1d1d95c6a3d96fc6dbe13d1ec257066413e52119",
+      "bytes": 4436
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "6df0109dc9c69ae3c236e4babf0a236e453ea6b47e4119ed5b15cf9e6f89c7c3",
+      "bytes": 3291
+    },
+    {
+      "skill": "laurel-crawford-narrative-content",
+      "path": "agents/openai.yaml",
+      "sha256": "03106ade5e3895d8ff9f6e9431506eed1b1480ae8917a486f014017248eccd6b",
+      "bytes": 263
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "path": "SKILL.md",
+      "sha256": "0b2c922ff3a0a66f9920584dca8f07552dac9a0bda22eb684144ef4dc4afd137",
+      "bytes": 5681
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "path": "references/research/01-sources.md",
+      "sha256": "3a5a9dca896a60707399366fe6b2c78310480c2f8b63e7d7155c41931329963d",
+      "bytes": 3073
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "c674053b72349855c261c43ae88b5dd458bc4a50e7c914a2fce616401026ecad",
+      "bytes": 4457
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "f4779605f8b711dae372feb028882a7b34034566f23f96f4a79b01f34adf44f9",
+      "bytes": 3324
+    },
+    {
+      "skill": "schneier-anderson-security-privacy",
+      "path": "agents/openai.yaml",
+      "sha256": "d8bdcc6f90f4c3be3c57a4bcf6289a4b70e5605afe4f57fc334eab8d8ae7a990",
+      "bytes": 268
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "path": "SKILL.md",
+      "sha256": "a7f2e8e871837094b70a2e078f7f506791f58381357a444302aae18c47905a26",
+      "bytes": 5710
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "path": "references/research/01-sources.md",
+      "sha256": "50ea527d7fd445ee43b7b201ade2535af4c28f404e4160c3734e6b0cc6e57d08",
+      "bytes": 3095
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "2d543cfe2c1799552c2b6cfad4198011a4493b63961f3693c401f90ec69272f2",
+      "bytes": 4405
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "6f9190b5cda0e25d907f2d1111b2a0edf3ef6c912b4973857b9dce89f71f3a65",
+      "bytes": 3243
+    },
+    {
+      "skill": "beyer-majors-reliability-operations",
+      "path": "agents/openai.yaml",
+      "sha256": "2ab41b13c48b59ff7a87eedcb5aa34fec2d869ad395d91003ce0fca4bcd21ce0",
+      "bytes": 269
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "path": "SKILL.md",
+      "sha256": "f3293587d402d4ba1f0e362de12aeda51440a229f1fc7970331ad5232ab68a8c",
+      "bytes": 5857
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "path": "references/research/01-sources.md",
+      "sha256": "da6bb0fd10fb7c8bd95a0c440bc028dd2fafdebb74b95d14da1f7185edfa1be3",
+      "bytes": 3122
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "b22a661c2cde23b29782358e854bcd8988acac66f6ae4a70b82e5d15aec44c39",
+      "bytes": 4603
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "de41776a52e47aaa77b5ca81b44af47ee4df2ad6c5ca50e8cc3c379af02b1480",
+      "bytes": 3424
+    },
+    {
+      "skill": "vanderheiden-holmes-accessibility-inclusion",
+      "path": "agents/openai.yaml",
+      "sha256": "332bea1bcab60904fa6a22fbb96684a0fbc04e50dc365ef52c43c26fa14979b2",
+      "bytes": 273
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "path": "SKILL.md",
+      "sha256": "2295c76db1481d78b4c1649e48aa297b73869f47172737f2d92383837b3e4c68",
+      "bytes": 5668
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "path": "references/research/01-sources.md",
+      "sha256": "4f972f10eaa7a53d34191a445d29562ff0db5f5404de75eaeb5be6def4beca85",
+      "bytes": 3047
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "1bd94cc9ebf1331bade35f39e563726983f41a35bee16479133a344aebb10166",
+      "bytes": 4443
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "52275ba61832df0c287f6d8bc739672caca270a6ac3e4d14598c844aa7637857",
+      "bytes": 3277
+    },
+    {
+      "skill": "kohavi-kleppmann-data-experimentation",
+      "path": "agents/openai.yaml",
+      "sha256": "465d997fb316efacb58f2a619e3d1c205fd6180cb58fabcfa275cd064725473c",
+      "bytes": 266
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "path": "SKILL.md",
+      "sha256": "b3b2893a96a4c5258dd9e6def890adffa99cd2084162ba33c65ab9d526dd445b",
+      "bytes": 6035
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "path": "references/research/01-sources.md",
+      "sha256": "965a646990cb020bbd7d6ed5b457ec22eb19b852ac75ef981225c0de3466a180",
+      "bytes": 3235
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "4c78bd30f39a49bc514feccf0eeb199481e508dc86ed9778c48f51c452a84c74",
+      "bytes": 4644
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "86f35d61df881d490c865d0f6a2abca041126427f719ffba7642faeedd30f6de",
+      "bytes": 3463
+    },
+    {
+      "skill": "edwards-chandler-localization-culturalization",
+      "path": "agents/openai.yaml",
+      "sha256": "fcd4ad5924b2b50dadfb741a7992c067e25f1496062b5294676586a5a2b4f76b",
+      "bytes": 273
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "path": "SKILL.md",
+      "sha256": "6efd325edb995b4c2b50530d1bbbce526034d0fb15411e4722364a5ef89e616c",
+      "bytes": 5792
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "path": "references/research/01-sources.md",
+      "sha256": "ab747fa778746042352fdf3b659da1fced92aa1c6a52ec33e56ac2baa19898b1",
+      "bytes": 3054
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "path": "references/research/02-extraction-notes.md",
+      "sha256": "68a7c067ba4f356854f52c5e089f5c904c8d593b521ddbe0c2be0579837ebac8",
+      "bytes": 4542
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "path": "references/research/03-key-quotes.md",
+      "sha256": "946482826b80fb5cf901f0c5ec5119561482184df91d995858bcaf538fe35c17",
+      "bytes": 3379
+    },
+    {
+      "skill": "catmull-goldratt-delivery-orchestration",
+      "path": "agents/openai.yaml",
+      "sha256": "299b81fa291eb6c7344394bd1b51815ba5d6435ba802442ce695e6ad599a42bd",
+      "bytes": 280
+    }
+  ]
+}

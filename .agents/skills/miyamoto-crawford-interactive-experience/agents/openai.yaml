@@ -1,0 +1,4 @@
+interface:
+  display_name: "Miyamoto Crawford Interactive Experience"
+  short_description: "Evidence-backed methods for interactive experience"
+  default_prompt: "Use $miyamoto-crawford-interactive-experience to handle this specialist task with evidence-backed master methods."

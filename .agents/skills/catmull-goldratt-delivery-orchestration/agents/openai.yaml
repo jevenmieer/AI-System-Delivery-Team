@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catmull Goldratt Delivery Orchestration"
+  short_description: "Evidence-backed methods for delivery orchestration"
+  default_prompt: "Use $catmull-goldratt-delivery-orchestration to handle this specialist task with evidence-backed master methods."

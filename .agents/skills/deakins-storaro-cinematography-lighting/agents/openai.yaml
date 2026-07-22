@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deakins Storaro Cinematography"
+  short_description: "Evidence-backed methods for camera and lighting"
+  default_prompt: "Use $deakins-storaro-cinematography-lighting to handle this specialist task with evidence-backed master methods."

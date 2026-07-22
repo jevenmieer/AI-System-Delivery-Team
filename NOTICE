@@ -1,0 +1,11 @@
+AI System Delivery Team
+
+This repository contains original project documentation, agent definitions, workflow contracts, validation utilities, and example project material licensed under Apache-2.0.
+
+Third-party materials retain their own licenses and notices. In particular:
+
+- The link-matching example includes graphology and graphology-shortest-path under their MIT licenses.
+- The link-matching example includes Lucide Static under its ISC license. See `system-delivery-team/tests/link-match-vfx/assets/LUCIDE-LICENSE.txt`.
+- The `ngc-602-public-domain.jpg` example image is identified as a NASA/ESA public-domain asset in `system-delivery-team/tests/link-match-vfx/THIRD_PARTY_NOTICES.md`.
+
+Names of public practitioners in the Skills identify source-method reference frames only. They do not imply endorsement, employment, authorship, or affiliation.

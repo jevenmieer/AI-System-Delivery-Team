@@ -1,0 +1,7 @@
+interface:
+  display_name: "Multimedia Master Team"
+  short_description: "Coordinate expert multimedia system handoffs"
+  default_prompt: "Use $multimedia-master-team to route and produce the specialist handoffs for this system."
+
+policy:
+  allow_implicit_invocation: true

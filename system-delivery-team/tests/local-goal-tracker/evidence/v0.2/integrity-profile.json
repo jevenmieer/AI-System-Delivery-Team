@@ -1,0 +1,65 @@
+{
+  "suite": "implementation-integrity-profile-v0.2",
+  "fixture": {
+    "goals": 1000,
+    "operations": 20000,
+    "events": 20000
+  },
+  "schema_query": {
+    "samples_ms": [
+      0.281,
+      0.048,
+      0.043,
+      0.042,
+      0.042,
+      0.041,
+      0.041
+    ],
+    "min_ms": 0.041,
+    "mean_ms": 0.077,
+    "max_ms": 0.281,
+    "result": [
+      [
+        1
+      ]
+    ]
+  },
+  "quick_check_1": {
+    "samples_ms": [
+      41.012,
+      34.468,
+      36.444,
+      37.803,
+      29.518,
+      33.469,
+      29.343
+    ],
+    "min_ms": 29.343,
+    "mean_ms": 34.58,
+    "max_ms": 41.012,
+    "result": [
+      [
+        "ok"
+      ]
+    ]
+  },
+  "integrity_check": {
+    "samples_ms": [
+      79.286,
+      78.065,
+      90.712,
+      105.708,
+      99.712,
+      92.43,
+      131.469
+    ],
+    "min_ms": 78.065,
+    "mean_ms": 96.769,
+    "max_ms": 131.469,
+    "result": [
+      [
+        "ok"
+      ]
+    ]
+  }
+}

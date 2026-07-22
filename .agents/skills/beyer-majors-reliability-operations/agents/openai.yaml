@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beyer Majors Reliability Operations"
+  short_description: "Evidence-backed methods for reliable operations"
+  default_prompt: "Use $beyer-majors-reliability-operations to handle this specialist task with evidence-backed master methods."

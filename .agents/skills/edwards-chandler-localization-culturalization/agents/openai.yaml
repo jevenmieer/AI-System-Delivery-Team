@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edwards Chandler Localization"
+  short_description: "Evidence-backed methods for global localization"
+  default_prompt: "Use $edwards-chandler-localization-culturalization to handle this specialist task with evidence-backed master methods."

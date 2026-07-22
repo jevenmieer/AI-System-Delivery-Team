@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keane Williams Animation Art"
+  short_description: "Evidence-backed methods for animation and art"
+  default_prompt: "Use $keane-williams-animation-art to handle this specialist task with evidence-backed master methods."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Schneier Anderson Security Privacy"
+  short_description: "Evidence-backed methods for security and privacy"
+  default_prompt: "Use $schneier-anderson-security-privacy to handle this specialist task with evidence-backed master methods."

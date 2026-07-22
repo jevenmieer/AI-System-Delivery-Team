@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vanderheiden Holmes Accessibility"
+  short_description: "Evidence-backed methods for accessible design"
+  default_prompt: "Use $vanderheiden-holmes-accessibility-inclusion to handle this specialist task with evidence-backed master methods."

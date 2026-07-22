@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "contract_version": "SDT-CONTRACT-0.3",
+  "team": "system-delivery-team",
+  "agents": [
+    "product-discovery-lead",
+    "product-ui-design-lead",
+    "systems-architect",
+    "implementation-lead",
+    "quality-verification-lead",
+    "system-delivery-orchestrator",
+    "interactive-experience-lead",
+    "animation-art-lead",
+    "vfx-motion-lead",
+    "technical-art-pipeline-lead",
+    "cinematography-lighting-lead",
+    "interactive-music-lead",
+    "sound-design-lead",
+    "technical-audio-lead",
+    "narrative-content-lead",
+    "security-privacy-lead",
+    "reliability-operations-lead",
+    "accessibility-inclusion-lead",
+    "data-experimentation-lead",
+    "localization-culturalization-lead"
+  ],
+  "skills": [
+    "cagan-torres-product-discovery",
+    "cooper-kare-product-ui-design",
+    "lampson-lamport-systems-architect",
+    "ousterhout-beck-software-implementation",
+    "kaner-bach-quality-verification",
+    "catmull-goldratt-delivery-orchestration",
+    "multimedia-master-team",
+    "miyamoto-crawford-interactive-experience",
+    "keane-williams-animation-art",
+    "muren-knoll-vfx-motion",
+    "libreri-lagarde-technical-art",
+    "deakins-storaro-cinematography-lighting",
+    "kondo-zimmer-interactive-music",
+    "burtt-gershin-sound-design",
+    "schmidt-collins-technical-audio",
+    "laurel-crawford-narrative-content",
+    "schneier-anderson-security-privacy",
+    "beyer-majors-reliability-operations",
+    "vanderheiden-holmes-accessibility-inclusion",
+    "kohavi-kleppmann-data-experimentation",
+    "edwards-chandler-localization-culturalization"
+  ],
+  "activation": {
+    "project_instructions": "AGENTS.md",
+    "project_config": ".codex/config.toml",
+    "project_agents": ".codex/agents",
+    "project_contract": ".codex/docs/system-delivery-team.md",
+    "specialist_roster": "docs/system-delivery/multimedia-system-team.md",
+    "project_skills": ".agents/skills"
+  },
+  "templates": [
+    "bounded-change.md",
+    "engineering-conflict-card.md",
+    "ai-assisted-pilot-evaluation.md"
+  ]
+}
